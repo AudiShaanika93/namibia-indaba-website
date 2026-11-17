@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Namibia Wildlife Conservation Research Indaba (NWCRI) 2027 | Call for Abstracts</title>
+<style>
+@font-face{font-family:'AvenirLT';src:url('Fonts/AvenirLTProBook.otf') format('opentype');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'AvenirLT';src:url('Fonts/AvenirLTProBookOblique.otf') format('opentype');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'AvenirLT';src:url('Fonts/AvenirLTProMedium.otf') format('opentype');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'AvenirLT';src:url('Fonts/AvenirLTProHeavy.otf') format('opentype');font-weight:800;font-style:normal;font-display:swap}
+:root{--green:#2F4A32;--green2:#46664A;--brown:#3B2A1E;--bark:#6B4A2F;--gold:#C9A04A;--gold2:#E3C27D;--sand:#F5EEDF;--paper:#FCFAF4;--ink:#1D1710;--muted:#6A5E50;--line:#E2D8C3}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{font-family:'AvenirLT','Avenir Next',Avenir,'Segoe UI',sans-serif;background:var(--paper);color:var(--ink);line-height:1.7;font-size:1.05rem}
+h1,h2,h3{font-family:'AvenirLT','Avenir Next',Avenir,'Segoe UI',sans-serif;line-height:1.12}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 1.5rem}
+.tbc{background:#FBEFCB;padding:0 .3rem;border-radius:2px;color:var(--ink)}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:50;background:var(--brown);border-bottom:3px solid var(--gold)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:62px}
+.brand{font-family:'AvenirLT','Avenir Next',Avenir,'Segoe UI',sans-serif;font-weight:800;color:var(--gold2);text-decoration:none;font-size:1.15rem;white-space:nowrap}
+.links{display:flex;gap:1.4rem;list-style:none;align-items:center;overflow-x:auto;scrollbar-width:none}
+.links::-webkit-scrollbar{display:none}
+.links a{color:var(--sand);text-decoration:none;font-weight:600;font-size:.92rem;white-space:nowrap;padding:.3rem 0;border-bottom:2px solid transparent}
+.links a:hover{border-bottom-color:var(--gold)}
+.links a.cta{background:var(--gold);color:var(--brown);padding:.45rem 1rem;border-radius:4px;border:0;font-weight:700}
+.links a.cta:hover{background:var(--gold2)}
+
+/* HERO */
+.hero{position:relative;color:#fff;background:var(--green) url('Giraffe in desert.jpg') center/cover no-repeat}
+.hero::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(35,28,18,.92) 0%,rgba(47,74,50,.78) 55%,rgba(47,74,50,.35) 100%)}
+.hero .wrap{position:relative;padding-top:6rem;padding-bottom:6rem}
+.hero .by{color:var(--gold2);font-weight:600;margin-bottom:1.2rem;max-width:34rem}
+.hero h1{font-size:clamp(2.4rem,6vw,4.4rem);font-weight:800;letter-spacing:-.02em;max-width:46rem;margin-bottom:1.2rem}
+.hero .theme{font-family:'AvenirLT','Avenir Next',Avenir,'Segoe UI',sans-serif;font-size:clamp(1.1rem,2.2vw,1.4rem);font-weight:500;max-width:38rem;line-height:1.35;margin-bottom:2rem;color:var(--sand)}
+.btn{display:inline-block;background:var(--gold);color:var(--brown);font-weight:700;padding:.9rem 1.7rem;border-radius:4px;text-decoration:none;transition:background .2s}
+.btn:hover{background:var(--gold2)}
+.btn.ghost{background:transparent;color:#fff;border:2px solid var(--gold2);margin-left:.7rem}
+.btn.ghost:hover{background:rgba(227,194,125,.18)}
+
+/* FACTS */
+.facts{background:var(--sand);border-bottom:1px solid var(--line)}
+.facts dl{display:grid;grid-template-columns:repeat(4,1fr)}
+.fact{padding:1.4rem 1rem 1.4rem 0}
+.fact+.fact{padding-left:1.3rem;border-left:1px solid var(--line)}
+.fact dt{font-size:.85rem;color:var(--muted);font-weight:600}
+.fact dd{font-family:'AvenirLT','Avenir Next',Avenir,'Segoe UI',sans-serif;font-size:1.25rem;font-weight:700;line-height:1.25;color:var(--brown)}
+
+/* SECTIONS */
+section{padding:4.5rem 0}
+section.alt{background:var(--sand)}
+h2{font-size:clamp(1.8rem,4vw,2.5rem);font-weight:700;color:var(--green);margin-bottom:1.3rem;letter-spacing:-.01em}
+h2::after{content:'';display:block;width:56px;height:4px;background:var(--gold);margin-top:.7rem}
+.two{display:grid;grid-template-columns:1.1fr .9fr;gap:3.5rem;align-items:start}
+p+p{margin-top:1rem}
+.lead{max-width:40rem}
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.ph{background:var(--green2) center/cover no-repeat;min-height:210px;border-radius:4px}
+.ph.tall{grid-row:span 2;min-height:430px}
+
+/* themes */
+.themes{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1.5rem}
+.theme-card{background:#fff;border:1px solid var(--line);border-left:5px solid var(--gold);padding:1.2rem 1.4rem;border-radius:4px}
+.theme-card:nth-child(even){border-left-color:var(--green2)}
+.theme-card h3{font-size:1.1rem;color:var(--brown);margin-bottom:.3rem}
+.theme-card p{font-size:.96rem;color:var(--muted)}
+.note{margin-top:1.4rem;color:var(--muted);max-width:40rem}
+
+/* abstracts */
+.spec{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:1.5rem 0 2rem}
+.spec div{background:var(--green);color:#fff;padding:1.4rem;border-radius:4px}
+.spec strong{display:block;font-family:'AvenirLT','Avenir Next',Avenir,'Segoe UI',sans-serif;font-size:1.9rem;color:var(--gold2);line-height:1.1}
+.spec span{font-size:.95rem;color:var(--sand)}
+.steps{list-style:none;counter-reset:s;max-width:42rem;margin-bottom:1.5rem}
+.steps li{counter-increment:s;display:grid;grid-template-columns:2.6rem 1fr;padding:.9rem 0;border-bottom:1px solid var(--line)}
+.steps li::before{content:counter(s);font-family:'AvenirLT','Avenir Next',Avenir,'Segoe UI',sans-serif;font-weight:800;font-size:1.5rem;color:var(--bark);line-height:1.2}
+.dates{list-style:none;border-left:3px solid var(--gold);margin:1rem 0 0 .5rem}
+.dates li{padding:.6rem 0 .6rem 1.4rem;position:relative}
+.dates li::before{content:'';position:absolute;left:-.62rem;top:1.05rem;width:.9rem;height:.9rem;background:var(--green);border:3px solid var(--sand);border-radius:50%}
+.dates strong{color:var(--brown)}
+.sub{color:var(--brown);font-size:1.3rem;margin-bottom:.4rem}
+
+/* programme */
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:4px;margin-top:1.5rem}
+table{width:100%;border-collapse:collapse;min-width:560px}
+th,td{text-align:left;padding:.85rem 1.2rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--brown);color:var(--gold2);font-family:'AvenirLT','Avenir Next',Avenir,'Segoe UI',sans-serif;font-weight:700}
+td:first-child{font-weight:700;color:var(--green);white-space:nowrap}
+tr:last-child td{border-bottom:0}
+tr.break td{background:var(--sand)}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.5rem}
+.cards.pair{grid-template-columns:repeat(2,1fr)}
+.card{background:#fff;border:1px solid var(--line);border-top:5px solid var(--gold);padding:1.4rem;border-radius:4px}
+.card:nth-child(2){border-top-color:var(--green2)}
+.card:nth-child(3){border-top-color:var(--bark)}
+.card h3{font-size:1.1rem;color:var(--brown);margin-bottom:.4rem}
+.card p{font-size:.96rem;color:var(--muted)}
+ul.tick{list-style:none;max-width:42rem;margin-top:1.2rem}
+ul.tick li{padding:.6rem 0 .6rem 1.6rem;position:relative;border-bottom:1px solid var(--line)}
+ul.tick li::before{content:'';position:absolute;left:0;top:1.15rem;width:.7rem;height:.7rem;background:var(--gold);transform:rotate(45deg)}
+
+/* partners + contact */
+.logos{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.5rem}
+.logo img{max-width:80%;max-height:70px;object-fit:contain}
+.logo.dark{background:var(--green);border-color:var(--green)}
+.btns{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn.dark{background:var(--green);color:#fff}
+.btn.dark:hover{background:var(--green2)}
+.contact a{color:var(--gold2)}
+.logo{border:1px solid var(--line);border-radius:4px;min-height:110px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:.9rem;background:#fff}
+.contact{background:var(--green);color:var(--sand)}
+.contact h2{color:#fff}
+.contact p{max-width:36rem;color:var(--sand)}
+.contact dl{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:2rem}
+.contact dt{color:var(--gold2);font-weight:700;font-size:.9rem}
+footer{background:var(--brown);color:#B9A98E;padding:1.8rem 0;font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+@media(max-width:860px){
+ .brand{font-size:1rem}
+ .hero .wrap{padding-top:3.5rem;padding-bottom:3.5rem}
+ .btn.ghost{margin:.8rem 0 0}
+ .facts dl{grid-template-columns:1fr 1fr}
+ .fact:nth-child(3){border-left:0;padding-left:0}
+ .fact:nth-child(n+3){border-top:1px solid var(--line)}
+ .two,.themes,.spec,.cards,.cards.pair,.contact dl{grid-template-columns:1fr}
+ .logos{grid-template-columns:1fr}
+ .ph.tall{min-height:260px;grid-row:auto}
+ section{padding:3rem 0}
+ nav .wrap{height:auto;padding-top:.6rem;padding-bottom:.6rem;flex-direction:column;align-items:flex-start;gap:.3rem}
+ .links{width:100%;gap:1.1rem}
+}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top">NWCRI 2027</a>
+    <ul class="links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#themes">Themes</a></li>
+      <li><a href="#abstracts">Abstracts</a></li>
+      <li><a href="#programme">Programme</a></li>
+      <li><a href="#attend">Attend</a></li>
+      <li><a href="#partners">Partners</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a class="cta" href="#abstracts">Submit abstract</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <p class="by">Hosted by the Giraffe Conservation Foundation (GCF) in collaboration with the Namibia Youth Chamber of Environment (NYCE)</p>
+    <h1>Namibia Wildlife Conservation Research Indaba 2027</h1>
+    <p class="theme">A National Platform for Emerging Conservation Professionals to Share, Learn and Connect</p>
+    <a class="btn" href="#abstracts">Call for abstracts</a>
+    <a class="btn ghost" href="#attend">Attend the Indaba</a>
+  </div>
+</header>
+
+<div class="facts">
+  <dl class="wrap">
+    <div class="fact"><dt>Date</dt><dd>15 March 2027</dd></div>
+    <div class="fact"><dt>Venue</dt><dd>NUST Lower Campus, Windhoek</dd></div>
+    <div class="fact"><dt>Format</dt><dd>One day, in person</dd></div>
+    <div class="fact"><dt>Abstract deadline</dt><dd>12 February 2027</dd></div>
+  </dl>
+</div>
+
+<main>
+<section id="about">
+  <div class="wrap two">
+    <div>
+      <h2>About the Indaba</h2>
+      <p class="lead">Namibia is internationally recognised for its pioneering approach to wildlife conservation, community-based natural resource management (CBNRM) and progressive environmental governance, supported by decades of research and collaboration.</p>
+      <p class="lead">Each year, Honours and Master's students carry out research on wildlife conservation, biodiversity and natural resource management. They share their findings within their own institutions, but there is no dedicated national platform where graduates from different institutions can engage with each other's work.</p>
+      <p class="lead">The Namibia Wildlife Conservation Research Indaba (NWCRI) fills that gap. Hosted by GCF in collaboration with NYCE, this one-day, in-person event brings together 50+ participants to share research, exchange ideas and strengthen a community of emerging conservation professionals.</p>
+    </div>
+    <div class="photos">
+      <div class="ph tall" role="img" aria-label="Giraffe in the desert" style="background-image:url('Giraffe in desert.jpg')"></div>
+      <div class="ph" role="img" aria-label="Oryx" style="background-image:url('Oryx.jpg')"></div>
+      <div class="ph" role="img" aria-label="Elephant" style="background-image:url('Elephant.jpg')"></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="objectives">
+  <div class="wrap">
+    <h2>Objectives</h2>
+    <p class="lead">To provide a national platform for Honours and Master's graduates to share research, exchange knowledge, build professional connections, foster future collaboration, and recognise postgraduate research in wildlife conservation and related fields in Namibia.</p>
+    <div class="cards">
+      <div class="card"><h3>Present and communicate</h3><p>Give graduates a platform to present their research and communicate their findings to peers from different academic institutions.</p></div>
+      <div class="card"><h3>Learn from each other</h3><p>Encourage peer-to-peer learning and dialogue, and broaden exposure to research across institutions and thematic areas.</p></div>
+      <div class="card"><h3>Connect and recognise</h3><p>Build connections around shared research interests, and celebrate the quality and diversity of postgraduate research in Namibia.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="themes">
+  <div class="wrap">
+    <h2>Thematic focus areas</h2>
+    <p class="lead">Presentations will fall under these areas. The final session schedule is confirmed once abstracts have been reviewed and selected.</p>
+    <div class="themes">
+      <div class="theme-card"><h3>Wildlife Management</h3><p>Behaviour, population dynamics, wildlife monitoring, habitat use, data-driven management, species management, and approaches to managing wildlife populations and habitats.</p></div>
+      <div class="theme-card"><h3>Wildlife Health</h3><p>Disease surveillance and management, veterinary interventions, wildlife health assessments, disease ecology, parasites, nutrition, and health considerations in wildlife management and translocations.</p></div>
+      <div class="theme-card"><h3>Community-Based Natural Resource Management (CBNRM)</h3><p>Community wildlife stewardship, communal conservancies, participatory management, benefit sharing, community livelihoods and human-wildlife coexistence.</p></div>
+      <div class="theme-card"><h3>Human-Wildlife Conflict</h3><p>Patterns and impacts of conflict, community experiences, mitigation strategies, coexistence approaches and methods for reducing conflict.</p></div>
+      <div class="theme-card"><h3>Natural Resource Law, Policy and Governance</h3><p>Environmental legislation, policy development, governance models, institutional frameworks, rights and regulations, decision-making, wildlife crime, anti-poaching, illegal wildlife trade and broader environmental crimes, including illegal mining.</p></div>
+      <div class="theme-card"><h3>Climate Change</h3><p>Effects of climate change on wildlife, habitats and ecosystems, climate-related threats, species vulnerability, adaptation and resilience.</p></div>
+      <div class="theme-card"><h3>Technology and Innovation for Wildlife Conservation</h3><p>Technologies and innovative approaches for research, monitoring and management, including GIS, remote sensing, camera traps, drones, artificial intelligence and other emerging tools.</p></div>
+    </div>
+    <p class="note">Not sure where your work fits? Submit it anyway and the committee will place it.</p>
+  </div>
+</section>
+
+<section class="alt" id="abstracts">
+  <div class="wrap">
+    <h2>Call for Student Abstracts – Namibia Indaba 2027</h2>
+    <p class="lead">We invite Honours and Master's graduates in wildlife conservation, environmental science, natural resource management and related fields to present their research. Eligible graduates from across Namibia are welcome.</p>
+    <div class="spec">
+      <div><strong>200</strong><span>words maximum for your abstract</span></div>
+      <div><strong>10 min</strong><span>to present your research</span></div>
+      <div><strong>5 min</strong><span>of Q&amp;A after each presentation</span></div>
+    </div>
+
+    <h3 class="sub">How to submit</h3>
+    <ol class="steps">
+      <li><span>Prepare a title for your presentation or project.</span></li>
+      <li><span>Write an abstract of no more than 200 words.</span></li>
+      <li><span>Download and review the abstract template. Make sure your abstract follows the format.</span></li>
+      <li><span>Submit your completed abstract using the online submission link below.</span></li>
+    </ol>
+    <div class="btns">
+      <a class="btn" href="https://docs.google.com/document/d/1Yh16XRxcVOAij-kaYVcSXn-Ya-mmWYtS-4R54ctOYtw/edit?usp=sharing" target="_blank" rel="noopener">Download abstract template</a>
+      <a class="btn dark" href="https://docs.google.com/forms/d/e/1FAIpQLSe-f93ZBBKcT5y6oTgKyihUF9xquoTUBmo_c-mQrSAXrza7IA/viewform?usp=sharing&amp;ouid=109356766618802246745" target="_blank" rel="noopener">Submit abstract</a>
+    </div>
+
+    <h3 class="sub" style="margin-top:2.5rem">Important dates</h3>
+    <ul class="dates">
+      <li><strong>Call for abstracts opens:</strong> 30 November 2026</li>
+      <li><strong>Abstract submission deadline:</strong> 12 February 2027</li>
+      <li><strong>Notification of outcomes:</strong> 1 March 2027</li>
+      <li><strong>Indaba:</strong> 15 March 2027, NUST Lower Campus, Windhoek</li>
+    </ul>
+  </div>
+</section>
+
+<section id="programme">
+  <div class="wrap">
+    <h2>Draft programme</h2>
+    <p class="lead">One day, 07:45 to 17:00. The programme will be refined once abstracts are received and the final presentations are confirmed.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Time</th><th>Session</th><th>Description</th></tr></thead>
+        <tbody>
+          <tr><td>07:45</td><td>Arrival and registration</td><td>Participant registration, name tags and event materials</td></tr>
+          <tr><td>08:30</td><td>Welcome and introduction</td><td>Welcome remarks, introduction to the Indaba and overview of the programme</td></tr>
+          <tr><td>08:45</td><td>Presentation session 1: Wildlife Management and Wildlife Health</td><td>10-minute research presentations followed by 5-minute Q&amp;A</td></tr>
+          <tr class="break"><td>10:30</td><td>Tea break and networking</td><td>Refreshments and informal networking</td></tr>
+          <tr><td>11:00</td><td>Presentation session 2: CBNRM, Human-Wildlife Conflict, and Natural Resource Law, Policy and Governance</td><td>10-minute research presentations followed by 5-minute Q&amp;A</td></tr>
+          <tr class="break"><td>12:45</td><td>Networking lunch</td><td>Lunch and informal peer networking</td></tr>
+          <tr><td>13:45</td><td>Presentation session 3: Climate Change, and Technology and Innovation</td><td>10-minute research presentations followed by 5-minute Q&amp;A</td></tr>
+          <tr><td>15:15</td><td>Graduate research panel discussion</td><td>Graduate-led discussion on research experiences, challenges, lessons learned and opportunities for continued research and collaboration</td></tr>
+          <tr class="break"><td>16:00</td><td>Tea break</td><td>Refreshments and informal networking</td></tr>
+          <tr><td>16:30</td><td>Research recognition and awards</td><td>Recognition of outstanding research presentations and scientific communication</td></tr>
+          <tr><td>16:50</td><td>Way forward</td><td>Reflections on the Indaba and opportunities for continued engagement</td></tr>
+          <tr><td>17:00</td><td>Closing remarks</td><td>Official closing</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="awards">
+  <div class="wrap">
+    <h2>Awards and recognition</h2>
+    <div class="cards pair">
+      <div class="card"><h3>Outstanding Research Presentation Award</h3><p>For a presentation that shows strong research, clear communication and effective engagement with the audience.</p></div>
+      <div class="card"><h3>Scientific Communication Award</h3><p>For a presenter who communicates their research clearly, effectively and engagingly.</p></div>
+    </div>
+    <p class="note">Award details and judging criteria will be confirmed. Awards may include certificates, vouchers or other forms of recognition, depending on sponsorship.</p>
+  </div>
+</section>
+
+<section id="attend">
+  <div class="wrap two">
+    <div>
+      <h2>Attend the Indaba</h2>
+      <p class="lead">You do not need to present to take part. Attendance is open to anyone who wants to learn from emerging research and connect with the next generation of conservation professionals.</p>
+      <ul class="tick">
+        <li>Students and graduates</li>
+        <li>Academics and lecturers</li>
+        <li>Researchers</li>
+        <li>Conservation practitioners</li>
+        <li>Other interested participants</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Registration</h2>
+      <p>Registration is required. Use the button below to register your attendance.</p>
+      <p style="margin-top:1.4rem"><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSeHPbGbVVPZqd45haV8rlFXgh2ruz5iIWrQ9p-pg2_Ul_DrTw/viewform?usp=sharing&amp;ouid=109356766618802246745" target="_blank" rel="noopener">Register to attend</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="partners">
+  <div class="wrap">
+    <h2>Organisers and sponsor</h2>
+    <p class="lead">The Indaba is hosted by the Giraffe Conservation Foundation in collaboration with the Namibia Youth Chamber of Environment, with thanks to our sponsor, FNB Namibia. Want to support future conservation leaders? Contact us to talk about sponsorship or in-kind support.</p>
+    <div class="logos">
+      <div class="logo dark"><img src="IMG_GCF_Logo_Orange_White.png" alt="Giraffe Conservation Foundation"></div>
+      <div class="logo"><img src="NYCE_logo.jpg" alt="Namibia Youth Chamber of Environment"></div>
+      <div class="logo"><img src="FNB_Namibia_Logo_sponsor.jpg" alt="FNB Namibia, sponsor"></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Contact the organisers</h2>
+    <p>For enquiries or further information, please contact the organisers.</p>
+    <dl>
+      <div><dt>Email</dt><dd><a href="mailto:naemi@giraffeconservation.org">naemi@giraffeconservation.org</a></dd></div>
+      <div><dt>WhatsApp</dt><dd><a href="https://wa.me/264818828782">+264 81 882 8782</a></dd></div>
+      <div><dt>Venue</dt><dd>NUST Lower Campus, Windhoek, Namibia</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Namibia Wildlife Conservation Research Indaba 2027</span>
+    <span>Giraffe Conservation Foundation and Namibia Youth Chamber of Environment</span>
+  </div>
+</footer>
+
+</body>
+</html>
